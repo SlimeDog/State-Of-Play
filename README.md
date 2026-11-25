@@ -3,6 +3,10 @@
 This page contains occasional updates to the status of SlimeDog plugins,
 with particular reference to compatibility with newer versions of Minecraft.
 
+### 2026-10-01 &mdash; AggressiveAnimals 2.0.1 released <br>
+
+AggressiveAnimals was updated for PaperMC only using Claude Code, to fix a memory leak with temporary worlds.
+
 ### 2026-10-01 &mdash; AggressiveAnimals 2.0.0 released <br>
 
 AggressiveAnimals was updated for PaperMC only using Claude Code, to support missing passive and neutral mobs. See [config.yml](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) for the current list of supported mobs.
