@@ -3,7 +3,9 @@
 This page contains occasional updates to the status of SlimeDog plugins,
 with particular reference to compatibility with newer versions of Minecraft.
 
-### 2026-10-01 &mdash; AggressiveAnimals 2.0.1 released <br>
+### 2026-12-12 &mdash; 26.4.1 support verified
+
+### 2026-11-23 &mdash; AggressiveAnimals 2.0.1 released <br>
 
 AggressiveAnimals was updated for PaperMC only using Claude Code, to fix a memory leak with temporary worlds.
 
@@ -25,8 +27,8 @@ The following sections show the status of each plugin for newer versions of Mine
 
 -----
 
-## AggressiveAnimals 2.0.0
-✅ Compatible with PaperMC 1.21.3 through 26.3 <br>
+## AggressiveAnimals 2.0.1
+✅ Compatible with PaperMC 1.21.3 through 26.4.1 <br>
 ✅ AggressiveAnimals 1.9.0 is compatible with previous versions of PaperMC <br> <!--
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⚠️ Ghast variants introduced after 1.21.3 are not supported: [ghastling](https://minecraft.wiki/w/Ghastling), [happy ghast](https://minecraft.wiki/w/Happy_Ghast) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⚠️ Passive mobs introduced after 1.21.3 are not supported:
@@ -37,18 +39,18 @@ The following sections show the status of each plugin for newer versions of Mine
 ⛔ Incompatible with SpigotMC 1.21.4 and later &mdash; MC version is not supported <br>
 
 ## BiomeRemap 3.2.4
-✅ Compatible with PaperMC and SpigotMC, through 26.3 <br>
+✅ Compatible with PaperMC and SpigotMC, through 26.4.1 <br>
 
 ## EntityCount 1.2.0
-✅ Compatible with PaperMC and SpigotMC, through 26.3 <br>
+✅ Compatible with PaperMC and SpigotMC, through 26.4.1 <br>
 
 ## MobColors 1.2.0
-✅ Compatible with PaperMC and SpigotMC: through 26.3 <br>
+✅ Compatible with PaperMC and SpigotMC: through 26.4.1 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⚠️ Cold, temperate, and warm variants introduced after 1.21.3 are not supported: [chicken](https://minecraft.wiki/w/Chicken#Variants), [cow](https://minecraft.wiki/w/Cow#Variants), [pig](https://minecraft.wiki/w/Pig#Variants) <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⚠️ Ghast variants introduced after 1.21.3 are not supported: [ghastling](https://minecraft.wiki/w/Ghastling), [happy ghast](https://minecraft.wiki/w/Happy_Ghast) <br>
 
 ## NetworkInterceptor 3.4.3
-✅ Compatible with PaperMC and SpigotMC, through 26.3 <br>
+✅ Compatible with PaperMC and SpigotMC, through 26.4.1 <br>
 ⚠️ Configuration modification required for Paper 1.21.11 and later <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &mdash; Add fill.papermc.io to the allowed configuration, to support the built-in version finder <br>
 ✅ Compatible with Velocity 3.4.0-* <br>
@@ -60,10 +62,10 @@ The following sections show the status of each plugin for newer versions of Mine
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &mdash; Some outgoing requests will no longer be recognized, as described at line 27 of [config.yml](https://github.com/SlimeDog/NetworkInterceptor/blob/master/src/main/resources/config.yml) <br>
 
 ## pHD 1.9.0
-✅ Compatible with PaperMC and SpigotMC, through 26.3 <br>
+✅ Compatible with PaperMC and SpigotMC, through 26.4.1 <br>
 <!-- ⚠️ 26.1.2 compatibility waiting for updates to hologram providers <br> --> 
 
 ## PluginVersions 1.3.5
-✅ Compatible with PaperMC and SpigotMC, through 26.3 <br>
+✅ Compatible with PaperMC and SpigotMC, through 26.4.1 <br>
 ✅ Compatible with BungeeCord 1.21-* <br>
 ✅ Compatible with Velocity 3.4.0-* <br>
