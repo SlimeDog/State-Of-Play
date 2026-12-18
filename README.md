@@ -3,7 +3,7 @@
 This page contains occasional updates to the status of SlimeDog plugins,
 with particular reference to compatibility with newer versions of Minecraft.
 
-### 2026-12-12 &mdash; 26.4.1 support verified
+### 2026-12-17 &mdash; 26.4.1 support verified
 
 ### 2026-11-23 &mdash; AggressiveAnimals 2.0.1 released <br>
 
